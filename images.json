@@ -1,72 +1,72 @@
 [
   {
-    "name": "Drawing 1",
-    "download_url": "https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Kpop/1.png",
-    "type": "file"
+    "title": "Drawing 1",
+    "url": "https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Kpop/1.png",
+    "price": 0
   },
   {
-    "name": "Drawing 2",
-    "download_url": "https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Kpop/2.png",
-    "type": "file"
+    "title": "Drawing 2",
+    "url": "https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Kpop/2.png",
+    "price": 0
   },
   {
-    "name": "Drawing 3",
-    "download_url":"https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Kpop/3.png",
-    "type": "file"
+    "title": "Drawing 3",
+    "url": "https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Kpop/3.png",
+    "price": 0
   },
   {
-    "name": "Drawing 4",
-    "download_url":"https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Kpop/4.png",
-    "type": "file"
+    "title": "Drawing 4",
+    "url": "https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Kpop/4.png",
+    "price": 0
   },
   {
-    "name": "Drawing 5",
-    "download_url": "https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Kpop/5.png",
-    "type": "file"
+    "title": "Drawing 5",
+    "url": "https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Kpop/5.png",
+    "price": 100
   },
   {
-    "name": "Drawing 6",
-    "download_url": "https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Kpop/6.png",
-    "type": "file"
+    "title": "Drawing 6",
+    "url": "https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Kpop/6.png",
+    "price": 100
   },
   {
-    "name": "Drawing 7",
-    "download_url":"https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Kpop/7.png",
-    "type": "file"
+    "title": "Drawing 7",
+    "url": "https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Kpop/7.png",
+    "price": 100
   },
   {
-    "name": "Drawing 8",
-    "download_url": "https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Kpop/8.png",
-    "type": "file"
+    "title": "Drawing 8",
+    "url": "https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Kpop/8.png",
+    "price": 100
   },
   {
-    "name": "Drawing 9",
-    "download_url": "https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Kpop/9.png",
-    "type": "file"
+    "title": "Drawing 9",
+    "url": "https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Kpop/9.png",
+    "price": 120
   },
   {
-    "name": "Drawing 10",
-    "download_url":"https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Kpop/10.png",
-    "type": "file"
+    "title": "Drawing 10",
+    "url": "https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Kpop/10.png",
+    "price": 120
   },
   {
-    "name": "Drawing 11",
-    "download_url": "https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Kpop/11.png",
-    "type": "file"
+    "title": "Drawing 11",
+    "url": "https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Kpop/11.png",
+    "price": 120
   },
   {
-    "name": "Drawing 12",
-    "download_url": "https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Anime/12.png",
-    "type": "file"
+    "title": "Drawing 12",
+    "url": "https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Anime/12.png",
+    "price": 150
   },
-   {
-    "name": "Drawing 13",
-    "download_url": "https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Anime/13.png",
-    "type": "file"
+  {
+    "title": "Drawing 13",
+    "url": "https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Anime/13.png",
+    "price": 150
   },
-   {
-    "name": "Drawing 14",
-    "download_url": "https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Anime/14.png",
-    "type": "file"
+  {
+    "title": "Drawing 14",
+    "url": "https://raw.githubusercontent.com/gamesspeedprodev-bot/Kpopardrawing/main/Anime/14.png",
+    "price": 150
   }
 ]
